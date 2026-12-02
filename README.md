@@ -132,7 +132,10 @@ A horror maze: explore dark corridors, find keys, avoid traps and escape lurking
 <td width="50%" valign="top">
 
 ### 🚙 [Armor the Vehicle](https://github.com/Kosheew/Armor-the-Vehicle-Game)
-<img src="https://raw.githubusercontent.com/Kosheew/Kosheew/main/Images/Vehicle%20Game/photo_1.jpg" width="100%" alt="Armor the Vehicle" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kosheew/Kosheew/main/Images/Vehicle%20Game/photo_1.jpg" height="220" alt="Armor the Vehicle screenshot 1" />
+  <img src="https://raw.githubusercontent.com/Kosheew/Kosheew/main/Images/Vehicle%20Game/photo_2.jpg" height="220" alt="Armor the Vehicle screenshot 2" />
+</p>
 
 Hyper-casual action: drive an armored vehicle through dynamic battlefields and take down enemies.
 
