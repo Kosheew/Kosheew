@@ -175,21 +175,6 @@ An economic strategy game with building mechanics and binary data saving.
 
 </details>
 
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kosheew&theme=tokyonight" width="100%" alt="Contribution overview" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kosheew&theme=tokyonight" width="49%" alt="Repositories per language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kosheew&theme=tokyonight" width="49%" alt="GitHub stats" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=Kosheew&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-
-</div>
-
 ## 📩 Let's Connect
 
 <div align="center">
